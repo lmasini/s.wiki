@@ -1,6 +1,6 @@
 * Added a global variable ``out_of_memory`` to **bman.c**
-* On start, out_of_memory is initialized to **false**.
-* If a **malloc()** fails, then out_of_memory is set to **true**.
+* On start, ``out_of_memory`` is initialized to **false**.
+* If a **malloc()** fails, then ``out_of_memory`` is set to **true**.
 * When the user try to save a check is done.
 ```python
   if out_of_memory is true :
