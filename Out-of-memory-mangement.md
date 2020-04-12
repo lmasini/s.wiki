@@ -6,7 +6,7 @@
   if out_of_memory is true :
       print "The editor ran out of memory! You want to save anyway?"
 ```
-* Once **out_of_memory** is **true**, it stays **true** (you have to restart).
+* Once ``out_of_memory`` is **true**, it stays **true** (you have to restart).
 
 * malloc is used in
   * bman.c
