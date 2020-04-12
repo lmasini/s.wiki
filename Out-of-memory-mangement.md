@@ -10,11 +10,11 @@
 
 * ``malloc()`` is used in
   * **bman.c**
-    * add_rec()
+    * ``add_rec()``
   * **buffer.c**
-    * buf_insert()   chiamato in bman via b_insert()
-    * buf_replace()  chiamato in bman via b_replace()
+    * ``buf_insert()``, then called in **bman.c** via ``b_insert()``.
+    * ``buf_replace()``, then called in **bman** via ``b_replace()``.
   * **lib.c**
-    * ckalloc()      non usato da bman
+    * ckalloc(), not used in **bman.c**
   * **yank.c**
-    * do_yank()      non usato da bman
+    * do_yank(), not used in **bman.c**
